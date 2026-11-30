@@ -7,6 +7,13 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		CC093C3C2EB62BAB00AA3E59 /* PressStart2P-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CC093C3B2EB62BAB00AA3E59 /* PressStart2P-Regular.ttf */; };
+		CC7B66BA2EB5225B0016FE0B /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC7B66B92EB522550016FE0B /* CardView.swift */; };
+		CC8F7F792EB51FD400F62A40 /* PlayingCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC8F7F782EB51FCF00F62A40 /* PlayingCard.swift */; };
+		CC8F7F7B2EB5206500F62A40 /* Deck.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC8F7F7A2EB5206000F62A40 /* Deck.swift */; };
+		CC8F7F7D2EB5210100F62A40 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC8F7F7C2EB520FA00F62A40 /* GameView.swift */; };
+		CCD62D772EB6478300A32E9A /* RulesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCD62D762EB6476C00A32E9A /* RulesStore.swift */; };
+		CCD62D792EB648D200A32E9A /* RuleEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCD62D782EB648C200A32E9A /* RuleEditorView.swift */; };
 		CCE573872638258300C375F6 /* Ring_of_FireApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCE573862638258300C375F6 /* Ring_of_FireApp.swift */; };
 		CCE573892638258300C375F6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCE573882638258300C375F6 /* ContentView.swift */; };
 		CCE5738B2638258500C375F6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CCE5738A2638258500C375F6 /* Assets.xcassets */; };
@@ -14,7 +21,14 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		CCE573832638258300C375F6 /* Ring_of_Fire.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Ring_of_Fire.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC093C3B2EB62BAB00AA3E59 /* PressStart2P-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "PressStart2P-Regular.ttf"; sourceTree = "<group>"; };
+		CC7B66B92EB522550016FE0B /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
+		CC8F7F782EB51FCF00F62A40 /* PlayingCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayingCard.swift; sourceTree = "<group>"; };
+		CC8F7F7A2EB5206000F62A40 /* Deck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Deck.swift; sourceTree = "<group>"; };
+		CC8F7F7C2EB520FA00F62A40 /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		CCD62D762EB6476C00A32E9A /* RulesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RulesStore.swift; sourceTree = "<group>"; };
+		CCD62D782EB648C200A32E9A /* RuleEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleEditorView.swift; sourceTree = "<group>"; };
+		CCE573832638258300C375F6 /* Ring of Fire.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Ring of Fire.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		CCE573862638258300C375F6 /* Ring_of_FireApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ring_of_FireApp.swift; sourceTree = "<group>"; };
 		CCE573882638258300C375F6 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		CCE5738A2638258500C375F6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -44,7 +58,7 @@
 		CCE573842638258300C375F6 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				CCE573832638258300C375F6 /* Ring_of_Fire.app */,
+				CCE573832638258300C375F6 /* Ring of Fire.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -52,11 +66,18 @@
 		CCE573852638258300C375F6 /* Ring_of_Fire */ = {
 			isa = PBXGroup;
 			children = (
+				CCD62D782EB648C200A32E9A /* RuleEditorView.swift */,
+				CCD62D762EB6476C00A32E9A /* RulesStore.swift */,
+				CC7B66B92EB522550016FE0B /* CardView.swift */,
+				CC8F7F7C2EB520FA00F62A40 /* GameView.swift */,
+				CC8F7F7A2EB5206000F62A40 /* Deck.swift */,
+				CC8F7F782EB51FCF00F62A40 /* PlayingCard.swift */,
 				CCE573862638258300C375F6 /* Ring_of_FireApp.swift */,
 				CCE573882638258300C375F6 /* ContentView.swift */,
 				CCE5738A2638258500C375F6 /* Assets.xcassets */,
 				CCE5738F2638258500C375F6 /* Info.plist */,
 				CCE5738C2638258500C375F6 /* Preview Content */,
+				CC093C3B2EB62BAB00AA3E59 /* PressStart2P-Regular.ttf */,
 			);
 			path = Ring_of_Fire;
 			sourceTree = "<group>";
@@ -86,7 +107,7 @@
 			);
 			name = Ring_of_Fire;
 			productName = Ring_of_Fire;
-			productReference = CCE573832638258300C375F6 /* Ring_of_Fire.app */;
+			productReference = CCE573832638258300C375F6 /* Ring of Fire.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -126,6 +147,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CC093C3C2EB62BAB00AA3E59 /* PressStart2P-Regular.ttf in Resources */,
 				CCE5738E2638258500C375F6 /* Preview Assets.xcassets in Resources */,
 				CCE5738B2638258500C375F6 /* Assets.xcassets in Resources */,
 			);
@@ -138,8 +160,14 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CC8F7F7B2EB5206500F62A40 /* Deck.swift in Sources */,
+				CCD62D792EB648D200A32E9A /* RuleEditorView.swift in Sources */,
 				CCE573892638258300C375F6 /* ContentView.swift in Sources */,
+				CC8F7F792EB51FD400F62A40 /* PlayingCard.swift in Sources */,
 				CCE573872638258300C375F6 /* Ring_of_FireApp.swift in Sources */,
+				CC7B66BA2EB5225B0016FE0B /* CardView.swift in Sources */,
+				CCD62D772EB6478300A32E9A /* RulesStore.swift in Sources */,
+				CC8F7F7D2EB5210100F62A40 /* GameView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -197,7 +225,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -252,7 +280,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -267,17 +295,19 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_ASSET_PATHS = "\"Ring_of_Fire/Preview Content\"";
+				DEVELOPMENT_TEAM = 9U7YYLX6NS;
 				ENABLE_PREVIEWS = YES;
 				INFOPLIST_FILE = Ring_of_Fire/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "GKCOMPANIES.Ring-of-Fire";
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = "Ring of Fire";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -288,17 +318,19 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_ASSET_PATHS = "\"Ring_of_Fire/Preview Content\"";
+				DEVELOPMENT_TEAM = 9U7YYLX6NS;
 				ENABLE_PREVIEWS = YES;
 				INFOPLIST_FILE = Ring_of_Fire/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "GKCOMPANIES.Ring-of-Fire";
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = "Ring of Fire";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};

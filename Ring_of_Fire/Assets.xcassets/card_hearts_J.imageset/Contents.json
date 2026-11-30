@@ -6,10 +6,12 @@
       "scale" : "1x"
     },
     {
+      "filename" : "card_hearts_J@2x.png",
       "idiom" : "universal",
       "scale" : "2x"
     },
     {
+      "filename" : "card_hearts_J@3x.png",
       "idiom" : "universal",
       "scale" : "3x"
     }

@@ -8,14 +8,36 @@
 import SwiftUI
 
 struct ContentView: View {
-    var body: some View {
-        Text("Hello, world!")
-            .padding()
-    }
-}
+    @State private var isGameViewPresented = false
+    @State private var isRuleEditorPresented = false
 
-struct ContentView_Previews: PreviewProvider {
-    static var previews: some View {
-        ContentView()
+    var body: some View {
+        ZStack {
+            Color.green.ignoresSafeArea()
+
+            VStack(spacing: 24) {
+                Button(action: {
+                    isGameViewPresented.toggle()
+                }) {
+                    Text("Play Game")
+                        .foregroundColor(.black)
+                        .font(.custom("PressStart2P-Regular", size: 28))
+                }
+                .fullScreenCover(isPresented: $isGameViewPresented) {
+                    GameView()
+                }
+
+                Button(action: {
+                    isRuleEditorPresented.toggle()
+                }) {
+                    Text("Edit Rules")
+                        .foregroundColor(.black)
+                        .font(.custom("PressStart2P-Regular", size: 20))
+                }
+                .fullScreenCover(isPresented: $isRuleEditorPresented) {
+                    RuleEditorView()
+                }
+            }
+        }
     }
 }
